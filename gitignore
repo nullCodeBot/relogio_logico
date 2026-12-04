@@ -1,9 +1,10 @@
-.venv/
-__pycache__/
-.pytest_cache/
-*.py[cod]
-*.xlsx
-*.log
-build/
-dist/
-*.egg-info/
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Ignored default folder with query files
+/queries/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
